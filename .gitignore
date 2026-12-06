@@ -1,0 +1,5 @@
+# PowerShell and editor artifacts
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
